@@ -1,0 +1,125 @@
+$ docker build -t djangoapp:latest .
+docker : #0 building with "desktop-linux" instance using docker driver
+At line:12 char:1
++ docker build --progress=plain -t djangoapp:latest . 2>&1 | Tee-Object ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 359B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 2.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/6] FROM 
+docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve 
+docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.2s
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 7.34MB / 12.12MB 0.5s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.5s done
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.5s done
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#5 DONE 0.8s
+
+#4 [internal] load build context
+#4 ...
+
+#5 [1/6] FROM 
+docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.4s done
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#5 DONE 1.2s
+
+#6 [2/6] WORKDIR /app
+#6 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 50.37MB 4.6s done
+#4 DONE 4.6s
+
+#7 [3/6] COPY requirements.txt .
+#7 DONE 0.1s
+
+#8 [4/6] RUN pip install --no-cache-dir -r requirements.txt
+#8 1.936 Collecting Django==6.1.4 (from -r requirements.txt (line 1))
+#8 2.016   Downloading django-6.1.4-py3-none-any.whl.metadata (3.9 kB)
+#8 2.054 Collecting gunicorn==27.0.1 (from -r requirements.txt (line 2))
+#8 2.064   Downloading gunicorn-27.0.1-py3-none-any.whl.metadata (5.6 kB)
+#8 2.255 Collecting pillow==13.0.0 (from -r requirements.txt (line 3))
+#8 2.265   Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#8 2.296 Collecting requests==2.34.2 (from -r requirements.txt (line 4))
+#8 2.306   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#8 2.349 Collecting asgiref>=3.9.1 (from Django==6.1.4->-r requirements.txt (line 1))
+#8 2.363   Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+#8 2.395 Collecting sqlparse>=0.5.0 (from Django==6.1.4->-r requirements.txt (line 1))
+#8 2.408   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+#8 2.590 Collecting charset_normalizer<4,>=2 (from requests==2.34.2->-r requirements.txt (line 4))
+#8 2.601   Downloading 
+charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 
+kB)
+#8 2.632 Collecting idna<4,>=2.5 (from requests==2.34.2->-r requirements.txt (line 4))
+#8 2.642   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#8 2.679 Collecting urllib3<3,>=1.26 (from requests==2.34.2->-r requirements.txt (line 4))
+#8 2.687   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#8 2.720 Collecting certifi>=2023.5.7 (from requests==2.34.2->-r requirements.txt (line 4))
+#8 2.731   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#8 2.763 Downloading django-6.1.4-py3-none-any.whl (8.4 MB)
+#8 3.051    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 8.4/8.4 MB 31.4 MB/s eta 0:00:00
+#8 3.061 Downloading gunicorn-27.0.1-py3-none-any.whl (263 kB)
+#8 3.081 Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#8 3.327    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 7.1/7.1 MB 29.3 MB/s eta 0:00:00
+#8 3.339 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#8 3.355 Downloading asgiref-3.13.0-py3-none-any.whl (27 kB)
+#8 3.370 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#8 3.444 Downloading 
+charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+#8 3.473 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#8 3.486 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+#8 3.499 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#8 3.756 Installing collected packages: urllib3, sqlparse, pillow, idna, gunicorn, charset_normalizer, certifi, 
+asgiref, requests, Django
+#8 6.748 Successfully installed Django-6.1.4 asgiref-3.13.0 certifi-2026.11.20 charset_normalizer-3.5.3 
+gunicorn-27.0.1 idna-3.22 pillow-13.0.0 requests-2.34.2 sqlparse-0.6.1 urllib3-2.8.0
+#8 6.748 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with 
+the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment 
+instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and 
+want to suppress this warning.
+#8 6.879 
+#8 6.879 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#8 6.879 [notice] To update, run: pip install --upgrade pip
+#8 DONE 7.1s
+
+#9 [5/6] COPY . .
+#9 DONE 0.9s
+
+#10 [6/6] RUN python manage.py collectstatic --noinput || true
+#10 1.229 
+#10 1.229 130 static files copied to '/app/staticfiles'.
+#10 DONE 1.3s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 3.8s done
+#11 exporting manifest sha256:d13d9104221bfdb9712637ba18c0d05b0faeaf33cef0944d991b6727cc061d53 0.0s done
+#11 exporting config sha256:a76ad37891c74120e8b303b3f0a578d738036e6003f7307dbe29e151b9601357 0.0s done
+#11 exporting attestation manifest sha256:dd4d84d0e46e418c42308a31c038acfe6be7ab5710a5614bfbeb3f99a74e5286 0.0s done
+#11 exporting manifest list sha256:7fda154be7ea5579430f671a95df8d8204a8d6a79f7ca603e6f2d401818549d0 0.0s done
+#11 naming to docker.io/library/djangoapp:latest done
+#11 unpacking to docker.io/library/djangoapp:latest
+#11 unpacking to docker.io/library/djangoapp:latest 4.2s done
+#11 DONE 8.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/97w0wqpccc1uogdxv7mqnx2lx

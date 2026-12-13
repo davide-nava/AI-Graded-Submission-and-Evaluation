@@ -1,0 +1,5 @@
+$ python manage.py migrate
+Operations to perform:
+  Apply all migrations: admin, auth, concert, contenttypes, sessions
+Running migrations:
+  No migrations to apply.
